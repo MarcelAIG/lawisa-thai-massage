@@ -110,7 +110,7 @@
     background-color: var(--soft-white);
     border-color: var(--lawisa-gold);
     color: #1F1E1B !important;
-    box-shadow: 0 0 14px rgba(217, 165, 29, 0.4), 0 6px 18px rgba(217, 165, 29, 0.22);
+    box-shadow: 0 0 14px rgba(213, 178, 99, 0.4), 0 6px 18px rgba(213, 178, 99, 0.22);
     transform: translateY(-2px);
 }
 
@@ -125,13 +125,13 @@
     text-decoration: none;
     padding: 0.3rem 0;
     margin-bottom: clamp(1rem, 1.8vw, 1.5rem);
-    border-bottom: 1px solid rgba(217, 165, 29, 0.34);
+    border-bottom: 1px solid rgba(213, 178, 99, 0.34);
     transition: color 0.22s ease, border-color 0.22s ease;
 }
 
 .svc-back-link:hover,
 .svc-back-link:focus-visible {
-    color: #1F4E3D;
+    color: var(--deep-gold);
     border-color: var(--lawisa-gold);
 }
 
@@ -142,8 +142,8 @@
     aspect-ratio: 4 / 3;
     padding: 7px;
     border-radius: 20px;
-    background: linear-gradient(145deg, #FFFDF8 0%, #F4ECE0 100%);
-    border: 1px solid rgba(217, 165, 29, 0.48);
+    background: linear-gradient(145deg, #FFFFFF 0%, #FAF2D2 100%);
+    border: 1px solid rgba(213, 178, 99, 0.48);
     box-shadow: 0 18px 42px rgba(28, 24, 19, 0.08);
 }
 
@@ -153,7 +153,7 @@
     height: 100%;
     border-radius: 13px;
     overflow: hidden;
-    border: 1px solid rgba(217, 165, 29, 0.42);
+    border: 1px solid rgba(213, 178, 99, 0.42);
     background-color: #2B2620;
     isolation: isolate;
     -webkit-mask-image: -webkit-radial-gradient(white, black);
@@ -182,20 +182,20 @@
     aspect-ratio: 3 / 2;
     padding: 8px;
     border-radius: 22px;
-    border: 1.5px solid rgba(217, 165, 29, 0.55);
+    border: 1.5px solid rgba(213, 178, 99, 0.55);
     box-shadow: 0 20px 48px rgba(28, 24, 19, 0.11), inset 0 1px 0 rgba(255, 255, 255, 0.85);
     transition: border-color 0.45s ease, box-shadow 0.45s ease, transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .svc-hero .svc-frame:hover {
     border-color: var(--lawisa-gold);
-    box-shadow: 0 0 22px rgba(217, 165, 29, 0.28), 0 26px 56px rgba(24, 20, 16, 0.16);
+    box-shadow: 0 0 22px rgba(213, 178, 99, 0.28), 0 26px 56px rgba(24, 20, 16, 0.16);
     transform: translateY(-2px);
 }
 
 .svc-hero .svc-frame-inner {
     border-radius: 15px;
-    border: 1px solid rgba(217, 165, 29, 0.52);
+    border: 1px solid rgba(213, 178, 99, 0.52);
 }
 
 .svc-hero .svc-frame-inner::after {
@@ -205,7 +205,7 @@
 }
 
 .svc-hero .svc-frame:hover .svc-frame-inner::after {
-    border-color: rgba(244, 212, 122, 0.72);
+    border-color: rgba(243, 224, 168, 0.72);
 }
 
 /* ==========================================================================
@@ -213,7 +213,7 @@
    ========================================================================== */
 .svc-about {
     background-color: var(--warm-ivory);
-    border-top: 1px solid rgba(217, 165, 29, 0.16);
+    border-top: 1px solid rgba(213, 178, 99, 0.16);
     padding: clamp(2.5rem, 4.8vw, 3.75rem) 0;
 }
 
@@ -251,7 +251,7 @@
    ========================================================================== */
 .svc-rates {
     background-color: var(--soft-white);
-    border-top: 1px solid rgba(217, 165, 29, 0.16);
+    border-top: 1px solid rgba(213, 178, 99, 0.16);
     padding: clamp(2.5rem, 4.8vw, 3.75rem) 0;
 }
 
@@ -284,11 +284,11 @@
 }
 
 .svc-rate-row:hover {
-    background-color: rgba(248, 244, 236, 0.75);
+    background-color: rgba(253, 249, 231, 0.8);
 }
 
 .svc-rate-row.is-selected {
-    background-color: #FAF6EE;
+    background-color: #FDF9E7;
     border-left-color: var(--lawisa-gold);
     padding-left: 1.25rem;
 }
@@ -321,7 +321,7 @@
     font-size: 1.04rem;
     font-weight: 600;
     font-variant-numeric: lining-nums tabular-nums;
-    color: #1F4E3D;
+    color: var(--deep-gold);
     min-width: 48px;
     text-align: right;
 }
@@ -331,7 +331,7 @@
    ========================================================================== */
 .svc-related {
     background-color: var(--warm-ivory);
-    border-top: 1px solid rgba(217, 165, 29, 0.16);
+    border-top: 1px solid rgba(213, 178, 99, 0.16);
     padding: clamp(2.5rem, 4.8vw, 3.75rem) 0 clamp(3rem, 5.5vw, 4.25rem);
 }
 
@@ -342,7 +342,7 @@
     gap: 1.25rem;
     margin-bottom: clamp(1.35rem, 2.2vw, 1.85rem);
     padding-bottom: 0.65rem;
-    border-bottom: 1px solid rgba(217, 165, 29, 0.24);
+    border-bottom: 1px solid rgba(213, 178, 99, 0.24);
 }
 
 .svc-related-header .svc-section-heading {
@@ -353,9 +353,9 @@
     font-family: var(--font-body);
     font-size: 0.8rem;
     font-weight: 500;
-    color: #1F4E3D;
+    color: var(--deep-gold);
     text-decoration: none;
-    border-bottom: 1px solid rgba(31, 78, 61, 0.3);
+    border-bottom: 1px solid rgba(142, 109, 37, 0.35);
     padding-bottom: 2px;
     white-space: nowrap;
     transition: color 0.2s ease, border-color 0.2s ease;
@@ -363,7 +363,7 @@
 
 .svc-related-all:hover,
 .svc-related-all:focus-visible {
-    color: var(--deep-gold);
+    color: var(--charcoal);
     border-color: var(--lawisa-gold);
 }
 
@@ -377,17 +377,17 @@
 .svc-mini-card {
     display: flex;
     flex-direction: column;
-    background-color: #FFFCF7;
-    border: 1px solid rgba(217, 165, 29, 0.22);
+    background-color: #FFFFFF;
+    border: 1px solid rgba(213, 178, 99, 0.32);
     border-radius: 18px;
     padding: 0.6rem;
-    box-shadow: 0 10px 24px rgba(28, 24, 19, 0.05);
+    box-shadow: 0 10px 24px rgba(142, 109, 37, 0.06);
     transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .svc-mini-card:hover,
 .svc-mini-card:focus-within {
-    border-color: rgba(217, 165, 29, 0.72);
+    border-color: rgba(213, 178, 99, 0.72);
     box-shadow: 0 14px 32px rgba(28, 24, 19, 0.08);
     transform: translateY(-2px);
 }
@@ -399,8 +399,8 @@
     aspect-ratio: 4 / 3;
     padding: 5px;
     border-radius: 14px;
-    background: linear-gradient(145deg, #FFFDF8 0%, #F4ECE0 100%);
-    border: 1px solid rgba(217, 165, 29, 0.42);
+    background: linear-gradient(145deg, #FFFFFF 0%, #FAF2D2 100%);
+    border: 1px solid rgba(213, 178, 99, 0.42);
 }
 
 .svc-mini-media-link {
@@ -445,8 +445,8 @@
     background-color: rgba(31, 30, 27, 0.76);
     backdrop-filter: blur(6px);
     -webkit-backdrop-filter: blur(6px);
-    border: 1px solid rgba(244, 212, 122, 0.55);
-    color: #FFFDF9;
+    border: 1px solid rgba(243, 224, 168, 0.55);
+    color: #FFFFFF;
     font-family: var(--font-body);
     font-size: 0.62rem;
     font-weight: 500;
@@ -470,7 +470,7 @@
     height: 100%;
     border-radius: 10px;
     overflow: hidden;
-    border: 1px solid rgba(217, 165, 29, 0.38);
+    border: 1px solid rgba(213, 178, 99, 0.38);
     background-color: #2B2620;
     isolation: isolate;
     -webkit-mask-image: -webkit-radial-gradient(white, black);
@@ -526,7 +526,7 @@
 
 .svc-mini-title-link:hover,
 .svc-mini-title-link:focus-visible {
-    color: #1F4E3D;
+    color: var(--deep-gold);
 }
 
 .svc-mini-price {
@@ -534,7 +534,7 @@
     font-size: 0.8rem;
     font-weight: 600;
     font-variant-numeric: lining-nums tabular-nums;
-    color: #1F4E3D;
+    color: var(--deep-gold);
     white-space: nowrap;
     flex-shrink: 0;
 }

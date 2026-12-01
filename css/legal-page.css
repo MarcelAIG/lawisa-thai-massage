@@ -35,13 +35,13 @@
     text-decoration: none;
     padding: 0.3rem 0;
     margin-bottom: clamp(1rem, 1.8vw, 1.5rem);
-    border-bottom: 1px solid rgba(217, 165, 29, 0.34);
+    border-bottom: 1px solid rgba(213, 178, 99, 0.34);
     transition: color 0.22s ease, border-color 0.22s ease;
 }
 
 .legal-back-link:hover,
 .legal-back-link:focus-visible {
-    color: #1F4E3D;
+    color: var(--deep-gold);
     border-color: var(--lawisa-gold);
 }
 
@@ -95,21 +95,21 @@
 }
 
 .legal-meta-sep {
-    color: rgba(217, 165, 29, 0.65);
+    color: rgba(213, 178, 99, 0.65);
 }
 
 .legal-cross-link {
-    color: #1F4E3D;
+    color: var(--deep-gold);
     font-weight: 500;
     text-decoration: none;
-    border-bottom: 1px solid rgba(31, 78, 61, 0.28);
+    border-bottom: 1px solid rgba(142, 109, 37, 0.35);
     padding-bottom: 1px;
     transition: color 0.2s ease, border-color 0.2s ease;
 }
 
 .legal-cross-link:hover,
 .legal-cross-link:focus-visible {
-    color: var(--deep-gold);
+    color: var(--charcoal);
     border-color: var(--lawisa-gold);
 }
 
@@ -118,7 +118,7 @@
    ========================================================================== */
 .legal-content {
     background-color: var(--warm-ivory);
-    border-top: 1px solid rgba(217, 165, 29, 0.16);
+    border-top: 1px solid rgba(213, 178, 99, 0.16);
     padding: clamp(2.5rem, 4.8vw, 3.75rem) 0 clamp(3.25rem, 6vw, 4.75rem);
 }
 
@@ -177,17 +177,17 @@
 }
 
 .legal-inline-link {
-    color: #1F4E3D;
+    color: var(--deep-gold);
     font-weight: 500;
     text-decoration: underline;
-    text-decoration-color: rgba(31, 78, 61, 0.35);
+    text-decoration-color: rgba(142, 109, 37, 0.4);
     text-underline-offset: 3px;
     transition: color 0.2s ease, text-decoration-color 0.2s ease;
 }
 
 .legal-inline-link:hover,
 .legal-inline-link:focus-visible {
-    color: var(--deep-gold);
+    color: var(--charcoal);
     text-decoration-color: var(--lawisa-gold);
 }
 
@@ -198,9 +198,10 @@
     gap: 0.55rem 1.5rem;
     margin: 1rem 0 0;
     padding: 1.25rem 1.4rem;
-    background-color: #FFFCF7;
-    border: 1px solid rgba(217, 165, 29, 0.24);
+    background-color: #FFFFFF;
+    border: 1px solid rgba(213, 178, 99, 0.36);
     border-radius: 14px;
+    box-shadow: 0 8px 22px rgba(142, 109, 37, 0.05);
 }
 
 .legal-facts dt {
@@ -226,9 +227,9 @@
     display: inline-block;
     padding: 0.1rem 0.55rem;
     border-radius: 6px;
-    background-color: rgba(217, 165, 29, 0.12);
-    border: 1px solid rgba(217, 165, 29, 0.32);
-    color: #6B4F0D;
+    background-color: #FAF2D2;
+    border: 1px solid rgba(213, 178, 99, 0.5);
+    color: #6B5114;
     font-size: 0.88em;
     font-weight: 500;
 }
@@ -237,8 +238,8 @@
 .legal-note-box {
     margin-top: 1.15rem;
     padding: 1.2rem 1.4rem;
-    background-color: #FFFCF7;
-    border: 1px solid rgba(217, 165, 29, 0.24);
+    background-color: #FFFFFF;
+    border: 1px solid rgba(213, 178, 99, 0.36);
     border-left: 3px solid var(--lawisa-gold);
     border-radius: 12px;
 }

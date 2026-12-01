@@ -4900,45 +4900,80 @@ a.lawisa-contact-meta-value:hover {
         transform: none !important;
         will-change: auto;
         -webkit-mask-image: none;
-        transition: background-color 0.16s ease-out, border-color 0.16s ease-out, box-shadow 0.18s ease-out;
+        -webkit-tap-highlight-color: transparent;
+        touch-action: manipulation;
+        transition: background-color 0.65s ease,
+            border-color 0.65s ease,
+            box-shadow 0.7s ease;
+        transition-delay: 0s !important;
     }
 
     .service-image {
-        transition: border-color 0.16s ease-out, box-shadow 0.18s ease-out;
+        transition: border-color 0.65s ease,
+            box-shadow 0.7s ease;
+    }
+
+    .service-image::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        border-radius: 999px 999px 18px 18px;
+        box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.14);
+        background: linear-gradient(to top,
+                rgba(18, 16, 14, 0.66) 0%,
+                rgba(18, 16, 14, 0.2) 45%,
+                rgba(0, 0, 0, 0) 100%);
+        z-index: 1;
+        pointer-events: none;
     }
 
     .service-image::after {
         background: linear-gradient(to top,
-                rgba(16, 14, 12, 0.88) 0%,
-                rgba(16, 14, 12, 0.48) 54%,
-                rgba(0, 0, 0, 0.04) 100%);
-        transition: box-shadow 0.16s ease-out;
+                rgba(16, 14, 12, 0.9) 0%,
+                rgba(16, 14, 12, 0.68) 68%,
+                rgba(16, 14, 12, 0.16) 100%);
+        box-shadow: inset 0 0 0 1.5px var(--lawisa-gold);
+        opacity: 0;
+        transition: opacity 0.68s ease;
     }
 
-    @media (hover: none), (pointer: coarse) {
-        .service-card:hover:not(.is-active-mobile),
-        .service-card.is-hovered:not(.is-active-mobile),
-        .service-card:focus-within:not(.is-active-mobile) {
-            background-color: #332E27;
-            border-color: rgba(213, 178, 99, 0.25);
-            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 14px 32px rgba(34, 33, 31, 0.12);
-        }
-
-        .service-card:hover:not(.is-active-mobile) .service-image,
-        .service-card.is-hovered:not(.is-active-mobile) .service-image,
-        .service-card:focus-within:not(.is-active-mobile) .service-image {
-            border-color: rgba(213, 178, 99, 0.65);
-            box-shadow: 0 0 10px rgba(213, 178, 99, 0.16), inset 0 0 0 1px rgba(255, 255, 255, 0.12);
-        }
-
-        .service-card:hover:not(.is-active-mobile) .service-image::after,
-        .service-card.is-hovered:not(.is-active-mobile) .service-image::after,
-        .service-card:focus-within:not(.is-active-mobile) .service-image::after {
-            box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.14);
-        }
+    /* Prevent sticky touch hover or focus-within from activating unselected cards on mobile/tablet */
+    .service-card:hover:not(.is-active-mobile),
+    .service-card.is-hovered:not(.is-active-mobile),
+    .service-card:focus-within:not(.is-active-mobile) {
+        background-color: #332E27;
+        border-color: rgba(213, 178, 99, 0.25);
+        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 14px 32px rgba(34, 33, 31, 0.12);
     }
 
-    /* Active centered massage card: luxury golden border & glow without mouse hover */
+    .service-card:hover:not(.is-active-mobile) .service-image,
+    .service-card.is-hovered:not(.is-active-mobile) .service-image,
+    .service-card:focus-within:not(.is-active-mobile) .service-image {
+        border-color: rgba(213, 178, 99, 0.65);
+        box-shadow: 0 0 10px rgba(213, 178, 99, 0.16), inset 0 0 0 1px rgba(255, 255, 255, 0.12);
+    }
+
+    .service-card:hover:not(.is-active-mobile) .service-image::after,
+    .service-card.is-hovered:not(.is-active-mobile) .service-image::after,
+    .service-card:focus-within:not(.is-active-mobile) .service-image::after {
+        opacity: 0;
+    }
+
+    .service-card:hover:not(.is-active-mobile) .service-price,
+    .service-card.is-hovered:not(.is-active-mobile) .service-price,
+    .service-card:focus-within:not(.is-active-mobile) .service-price {
+        margin-bottom: 0;
+    }
+
+    .service-card:hover:not(.is-active-mobile) .service-desc,
+    .service-card.is-hovered:not(.is-active-mobile) .service-desc,
+    .service-card:focus-within:not(.is-active-mobile) .service-desc {
+        max-height: 0;
+        opacity: 0;
+        transform: translateY(14px);
+    }
+
+    /* Selected mobile massage card: champagne gold highlight & gently expanded description */
     .service-card.is-active-mobile {
         background-color: var(--lawisa-gold);
         border-color: var(--lawisa-gold);
@@ -4951,7 +4986,7 @@ a.lawisa-contact-meta-value:hover {
     }
 
     .service-card.is-active-mobile .service-image::after {
-        box-shadow: inset 0 0 0 1.5px var(--lawisa-gold);
+        opacity: 1;
     }
 
     .service-info {
@@ -4970,20 +5005,48 @@ a.lawisa-contact-meta-value:hover {
     }
 
     .service-price {
-        margin-bottom: 0.38rem !important;
+        margin-bottom: 0;
         font-size: 0.84rem;
+        transition: margin-bottom 0.6s ease;
+    }
+
+    .service-card.is-active-mobile .service-price {
+        margin-bottom: 0.55rem;
+        transition: margin-bottom 0.76s cubic-bezier(0.25, 0.8, 0.25, 1);
     }
 
     .service-desc {
-        max-height: none;
-        opacity: 0.92;
-        transform: none;
-        font-size: 0.84rem;
-        line-height: 1.44;
-        display: -webkit-box;
-        -webkit-line-clamp: 2;
-        -webkit-box-orient: vertical;
+        max-height: 0;
+        opacity: 0;
         overflow: hidden;
+        transform: translateY(14px);
+        display: block;
+        -webkit-line-clamp: unset;
+        -webkit-box-orient: initial;
+        font-size: 0.84rem;
+        line-height: 1.46;
+        transition: max-height 0.6s ease,
+            opacity 0.42s ease,
+            transform 0.56s ease;
+    }
+
+    .service-card.is-active-mobile .service-desc {
+        max-height: var(--desc-h, 160px);
+        opacity: 1;
+        transform: translateY(0);
+        transition: max-height 0.82s cubic-bezier(0.25, 0.8, 0.25, 1),
+            opacity 0.7s ease 0.1s,
+            transform 0.78s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .service-card,
+        .service-image,
+        .service-image::after,
+        .service-price,
+        .service-desc {
+            transition: none;
+        }
     }
 
     .service-link {
@@ -5334,6 +5397,100 @@ a.lawisa-contact-meta-value:hover {
 
     .lawisa-offer-card {
         height: 410px;
+        cursor: default;
+        -webkit-tap-highlight-color: transparent;
+        touch-action: manipulation;
+        transition: border-color 0.65s ease, box-shadow 0.7s ease;
+    }
+
+    .lawisa-offer-card::before {
+        transition: border-color 0.65s ease, box-shadow 0.68s ease;
+    }
+
+    .lawisa-offer-card-scrim::after {
+        transition: opacity 0.68s ease;
+    }
+
+    .lawisa-offer-badge {
+        transition: background-color 0.55s ease, border-color 0.55s ease;
+    }
+
+    .lawisa-offer-card-cue {
+        transition: opacity 0.48s ease, transform 0.52s ease;
+    }
+
+    .lawisa-offer-card-reveal {
+        transition: grid-template-rows 0.6s ease,
+            opacity 0.42s ease,
+            transform 0.55s ease;
+    }
+
+    .lawisa-offer-card.is-open .lawisa-offer-card-reveal {
+        transition: grid-template-rows 0.82s cubic-bezier(0.25, 0.8, 0.25, 1),
+            opacity 0.7s ease 0.1s,
+            transform 0.78s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    /* Prevent sticky touch hover or focus-within from activating non-active offer cards on mobile */
+    .lawisa-offer-card:hover:not(.is-open),
+    .lawisa-offer-card:focus-within:not(.is-open) {
+        transform: none;
+        border-color: rgba(213, 178, 99, 0.36);
+        box-shadow: 0 18px 42px rgba(34, 33, 31, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+    }
+
+    .lawisa-offer-card:hover:not(.is-open)::before,
+    .lawisa-offer-card:focus-within:not(.is-open)::before {
+        border-color: rgba(255, 246, 214, 0.28);
+        box-shadow: none;
+    }
+
+    .lawisa-offer-card:hover:not(.is-open) .lawisa-offer-card-scrim::after,
+    .lawisa-offer-card:focus-within:not(.is-open) .lawisa-offer-card-scrim::after {
+        opacity: 0;
+    }
+
+    .lawisa-offer-card:hover:not(.is-open) .lawisa-offer-badge,
+    .lawisa-offer-card:focus-within:not(.is-open) .lawisa-offer-badge {
+        background: rgba(24, 20, 16, 0.48);
+        border-color: rgba(243, 224, 168, 0.44);
+    }
+
+    .lawisa-offer-card:hover:not(.is-open) .lawisa-offer-card-cue,
+    .lawisa-offer-card:focus-within:not(.is-open) .lawisa-offer-card-cue {
+        opacity: 1;
+        transform: none;
+    }
+
+    .lawisa-offer-card:hover:not(.is-open) .lawisa-offer-card-reveal,
+    .lawisa-offer-card:focus-within:not(.is-open) .lawisa-offer-card-reveal {
+        grid-template-rows: 0fr;
+        opacity: 0;
+        transform: translateY(14px);
+        pointer-events: none;
+    }
+
+    /* Active scroll-centered mobile offer card: champagne gold glow + synchronized reveal */
+    .lawisa-offer-card.is-open {
+        transform: none;
+        border-color: var(--lawisa-gold);
+        box-shadow: 0 0 22px rgba(213, 178, 99, 0.48), 0 14px 38px rgba(213, 178, 99, 0.34);
+    }
+
+    .lawisa-offer-card.is-open::before {
+        border-color: rgba(243, 224, 168, 0.85);
+        box-shadow: inset 0 0 18px rgba(213, 178, 99, 0.22);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .lawisa-offer-card,
+        .lawisa-offer-card::before,
+        .lawisa-offer-card-scrim::after,
+        .lawisa-offer-badge,
+        .lawisa-offer-card-cue,
+        .lawisa-offer-card-reveal {
+            transition: none;
+        }
     }
 
     .lawisa-offer-card-title {
@@ -5613,11 +5770,25 @@ a.lawisa-contact-meta-value:hover {
     }
 
     .service-info {
-        padding: 1.15rem;
+        padding: 1.15rem 1.25rem 1.2rem;
+    }
+
+    .service-info > div {
+        padding-bottom: 0.65rem;
+        margin-bottom: 0.72rem;
     }
 
     .service-info h3 {
-        font-size: 1.2rem;
+        font-size: 1.18rem;
+    }
+
+    .service-card.is-active-mobile .service-price {
+        margin-bottom: 0.45rem;
+    }
+
+    .service-desc {
+        font-size: 0.8rem;
+        line-height: 1.42;
     }
 
     .about-logo-badge {
@@ -5658,7 +5829,29 @@ a.lawisa-contact-meta-value:hover {
     }
 
     .lawisa-offer-card {
-        height: 392px;
+        height: 405px;
+    }
+
+    .lawisa-offer-badge {
+        top: 20px;
+        left: 20px;
+    }
+
+    .lawisa-offer-card-body {
+        padding: 1.25rem 1.35rem 1.35rem;
+    }
+
+    .lawisa-offer-divider {
+        margin: 0.65rem 0 0.65rem;
+    }
+
+    .lawisa-offer-card-tagline {
+        font-size: 1.06rem;
+        margin-bottom: 0.55rem;
+    }
+
+    .lawisa-offer-card-details {
+        margin-bottom: 0.95rem;
     }
 }
 

@@ -45,7 +45,7 @@
                 var params = new URLSearchParams(window.location.search);
                 var paramLang = params.get('lang');
                 var storedLang = null;
-                try { storedLang = window.sessionStorage.getItem('lawisa_lang'); } catch (err) {}
+                try { storedLang = window.sessionStorage.getItem('lawisa_lang'); } catch (err) { }
                 var useEn = paramLang === 'en' || (!paramLang && storedLang === 'en');
                 if (useEn) {
                     var enUrl = 'https://lawisa-thai-massage.pages.dev/?lang=en';
@@ -68,12 +68,14 @@
                     setMeta('meta[name="twitter:title"]', enTitle);
                     setMeta('meta[name="twitter:description"]', enDesc);
                 }
-            } catch (e) {}
+            } catch (e) { }
         })();
     </script>
 
     <!-- Hero Poster Preload & Preconnects -->
-    <link rel="preload" as="image" href="public/images/hero-poster.webp" imagesrcset="public/images/hero-poster-mobile.webp 960w, public/images/hero-poster.webp 1920w" imagesizes="100vw" type="image/webp" fetchpriority="high">
+    <link rel="preload" as="image" href="public/images/hero-poster.webp"
+        imagesrcset="public/images/hero-poster-mobile.webp 960w, public/images/hero-poster.webp 1920w"
+        imagesizes="100vw" type="image/webp" fetchpriority="high">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
@@ -81,7 +83,7 @@
         href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,400..500&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&display=swap"
         rel="stylesheet">
 
-    <link rel="stylesheet" href="style.css?v=81">
+    <link rel="stylesheet" href="style.css?v=86">
 
     <!-- GSAP for Horizontal Scroll (Deferred to avoid render-blocking) -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
@@ -280,7 +282,10 @@
         <div class="header-container">
             <div class="logo">
                 <a href="#accueil" aria-label="LAWISA Thaï Massage — Accueil" data-i18n-aria="footer_top_aria">
-                    <img width="1962" height="801" src="public/images/logo-gold.webp" alt="Logo LAWISA Thaï Massage Paris 8ᵉ" class="logo-img" decoding="async" srcset="public/images/logo-gold-640w.webp 640w, public/images/logo-gold.webp 1962w" sizes="(max-width: 768px) 130px, 220px">
+                    <img width="1962" height="801" src="public/images/logo-gold.webp"
+                        alt="Logo LAWISA Thaï Massage Paris 8ᵉ" class="logo-img" decoding="async"
+                        srcset="public/images/logo-gold-640w.webp 640w, public/images/logo-gold.webp 1962w"
+                        sizes="(max-width: 768px) 130px, 220px">
                 </a>
             </div>
             <nav class="nav-links">
@@ -293,8 +298,8 @@
             </nav>
             <div class="nav-actions">
                 <div class="lang-switch notranslate" translate="no">
-                    <a href="/" class="lang-btn active" data-lang="fr" hreflang="fr" translate="no">FR</a> | <a href="/?lang=en" class="lang-btn"
-                        data-lang="en" hreflang="en" translate="no">EN</a>
+                    <a href="/" class="lang-btn active" data-lang="fr" hreflang="fr" translate="no">FR</a> | <a
+                        href="/?lang=en" class="lang-btn" data-lang="en" hreflang="en" translate="no">EN</a>
                 </div>
                 <a href="https://www.fresha.com/a/lawisa-thai-massage-paris-183-rue-du-faubourg-saint-honore-oiragzk9/booking"
                     target="_blank" rel="noopener noreferrer" class="btn-header" data-i18n="nav_book">Réserver</a>
@@ -323,16 +328,18 @@
             <div class="hero-content fade-in-up">
                 <h1 data-i18n="hero_title">L’Art du Massage Thaïlandais<br><span class="hero-title-sub">au cœur de
                         Paris</span></h1>
-                <p class="subtitle" data-i18n="hero_subtitle">Massages thaïlandais authentiques et soins aux huiles chaudes au Faubourg Saint-Honoré, Paris&nbsp;8ème.</p>
+                <p class="subtitle" data-i18n="hero_subtitle">Massages thaïlandais authentiques et soins aux huiles
+                    chaudes au Faubourg Saint-Honoré, Paris&nbsp;8ème.</p>
 
                 <div class="hero-actions">
                     <a href="https://www.fresha.com/a/lawisa-thai-massage-paris-183-rue-du-faubourg-saint-honore-oiragzk9/booking"
-                        target="_blank" rel="noopener noreferrer" class="btn-primary" data-i18n="hero_btn_book">Réserver maintenant</a>
+                        target="_blank" rel="noopener noreferrer" class="btn-primary" data-i18n="hero_btn_book">Réserver
+                        maintenant</a>
                     <a href="tel:+33636432381" class="btn-secondary"
                         aria-label="Appeler LAWISA Thaï Massage au +33 6 36 43 23 81"
                         data-i18n-aria="hero_btn_call_aria">
-                        <svg class="hero-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <svg class="hero-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <path
                                 d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z">
                             </path>
@@ -357,8 +364,7 @@
         <div class="container">
             <div class="services-header">
                 <h2 class="section-title fade-in-up" data-i18n="section_massages">Nos Massages</h2>
-                <a href="/massages/" class="services-discover-btn fade-in-up"
-                    data-i18n-href="nav_massages_url">
+                <a href="/massages/" class="services-discover-btn fade-in-up" data-i18n-href="nav_massages_url">
                     <span data-i18n="services_discover_btn">Découvrir</span>
                     <span class="services-discover-arrow" aria-hidden="true">→</span>
                 </a>
@@ -560,16 +566,23 @@
             <div class="about-showcase-media fade-in-up">
                 <div class="about-showcase-photo">
                     <div class="about-showcase-photo-inner">
-                        <img width="1365" height="2048" src="public/images/WhatsApp Image 2026-11-15 at 15.36.15 (7).webp"
-                            alt="Salon Lawisa Thaï Massage Paris 8e" data-i18n-alt="about_photo_alt" loading="lazy" decoding="async" srcset="public/images/WhatsApp%20Image%202026-11-15%20at%2015.36.15%20(7)-640w.webp 640w, public/images/WhatsApp%20Image%202026-11-15%20at%2015.36.15%20(7).webp 1365w" sizes="(max-width: 768px) 92vw, 50vw">
+                        <img width="1365" height="2048"
+                            src="public/images/WhatsApp Image 2026-11-15 at 15.36.15 (7).webp"
+                            alt="Salon Lawisa Thaï Massage Paris 8e" data-i18n-alt="about_photo_alt" loading="lazy"
+                            decoding="async"
+                            srcset="public/images/WhatsApp%20Image%202026-11-15%20at%2015.36.15%20(7)-640w.webp 640w, public/images/WhatsApp%20Image%202026-11-15%20at%2015.36.15%20(7).webp 1365w"
+                            sizes="(max-width: 768px) 92vw, 50vw">
                     </div>
                 </div>
                 <div class="about-logo-badge">
                     <div class="about-logo-badge-frame">
                         <div class="about-logo-badge-inner">
-                            <img width="1741" height="1166" src="public/images/WhatsApp Image 2026-11-15 at 15.36.15 (3).webp"
+                            <img width="1741" height="1166"
+                                src="public/images/WhatsApp Image 2026-11-15 at 15.36.15 (3).webp"
                                 alt="Emblème doré à fleur de frangipanier du salon LAWISA"
-                                data-i18n-alt="about_badge_alt" loading="lazy" decoding="async" srcset="public/images/WhatsApp%20Image%202026-11-15%20at%2015.36.15%20(3)-640w.webp 640w, public/images/WhatsApp%20Image%202026-11-15%20at%2015.36.15%20(3).webp 1741w" sizes="(max-width: 768px) 92vw, 50vw">
+                                data-i18n-alt="about_badge_alt" loading="lazy" decoding="async"
+                                srcset="public/images/WhatsApp%20Image%202026-11-15%20at%2015.36.15%20(3)-640w.webp 640w, public/images/WhatsApp%20Image%202026-11-15%20at%2015.36.15%20(3).webp 1741w"
+                                sizes="(max-width: 768px) 92vw, 50vw">
                         </div>
                     </div>
                 </div>
@@ -579,9 +592,13 @@
             <div class="about-showcase-content fade-in-up" style="transition-delay: 0.1s;">
                 <span class="about-eyebrow" data-i18n="about_eyebrow">LE SALON</span>
 
-                <h2 class="about-heading" data-i18n="about_title">Le Salon LAWISA,<span class="about-heading-accent">un havre de calme à Paris&nbsp;8ᵉ</span></h2>
+                <h2 class="about-heading" data-i18n="about_title">Le Salon LAWISA,<span class="about-heading-accent">un
+                        havre de calme à Paris&nbsp;8ᵉ</span></h2>
 
-                <p class="about-lead" data-i18n="about_lead">Situé au 183&nbsp;Rue du Faubourg Saint-Honoré dans le 8ème&nbsp;arrondissement de Paris, entre les Champs-Élysées et le quartier de&nbsp;Courcelles, le salon LAWISA vous accueille dans une atmosphère paisible dédiée au massage thaïlandais&nbsp;traditionnel.</p>
+                <p class="about-lead" data-i18n="about_lead">Situé au 183&nbsp;Rue du Faubourg Saint-Honoré dans le
+                    8ème&nbsp;arrondissement de Paris, entre les Champs-Élysées et le quartier de&nbsp;Courcelles, le
+                    salon LAWISA vous accueille dans une atmosphère paisible dédiée au massage
+                    thaïlandais&nbsp;traditionnel.</p>
 
                 <div class="about-actions">
                     <a href="#galerie" class="about-btn-primary">
@@ -639,7 +656,8 @@
             <div class="lawisa-offers-header fade-in-up">
                 <span class="lawisa-offers-eyebrow" data-i18n="offers_eyebrow">PRIVILÈGES &amp; FORFAITS</span>
                 <h2 class="lawisa-offers-title" data-i18n="offers_title">Offres &amp; Forfaits</h2>
-                <p class="lawisa-offers-subtitle" data-i18n="offers_subtitle">Des parenthèses privilégiées pensées pour prolonger votre bien-être au cœur du 8ᵉ&nbsp;arrondissement.</p>
+                <p class="lawisa-offers-subtitle" data-i18n="offers_subtitle">Des parenthèses privilégiées pensées pour
+                    prolonger votre bien-être au cœur du 8ᵉ&nbsp;arrondissement.</p>
             </div>
 
             <div class="lawisa-offers-grid">
@@ -790,55 +808,78 @@
             <div class="lawisa-gallery-mosaic fade-in-up" style="transition-delay: 0.1s;">
                 <div class="lawisa-gallery-item is-tall gallery-item" data-index="0" role="button" tabindex="0">
                     <div class="lawisa-gallery-inner">
-                        <img width="1365" height="2048" src="public/images/WhatsApp Image 2026-11-15 at 15.36.15 (7).webp"
+                        <img width="1365" height="2048"
+                            src="public/images/WhatsApp Image 2026-11-15 at 15.36.15 (7).webp"
                             alt="Architecture intérieure et luminaires dorés LAWISA" data-i18n-alt="gallery_cap_1"
-                            loading="lazy" decoding="async" srcset="public/images/WhatsApp%20Image%202026-11-15%20at%2015.36.15%20(7)-640w.webp 640w, public/images/WhatsApp%20Image%202026-11-15%20at%2015.36.15%20(7).webp 1365w" sizes="(max-width: 768px) 92vw, 50vw">
-                        <div class="lawisa-gallery-caption" data-i18n="gallery_cap_1">Architecture &amp; Luminaires Dorés
+                            loading="lazy" decoding="async"
+                            srcset="public/images/WhatsApp%20Image%202026-11-15%20at%2015.36.15%20(7)-640w.webp 640w, public/images/WhatsApp%20Image%202026-11-15%20at%2015.36.15%20(7).webp 1365w"
+                            sizes="(max-width: 768px) 92vw, 50vw">
+                        <div class="lawisa-gallery-caption" data-i18n="gallery_cap_1">Architecture &amp; Luminaires
+                            Dorés
                         </div>
                     </div>
                 </div>
 
                 <div class="lawisa-gallery-item is-wide-left gallery-item" data-index="1" role="button" tabindex="0">
                     <div class="lawisa-gallery-inner">
-                        <img width="2048" height="1365" src="public/images/WhatsApp Image 2026-11-15 at 15.36.15 (1).webp"
+                        <img width="2048" height="1365"
+                            src="public/images/WhatsApp Image 2026-11-15 at 15.36.15 (1).webp"
                             alt="Réception et espace d'accueil LAWISA" data-i18n-alt="gallery_cap_2" loading="lazy"
-                            decoding="async" srcset="public/images/WhatsApp%20Image%202026-11-15%20at%2015.36.15%20(1)-640w.webp 640w, public/images/WhatsApp%20Image%202026-11-15%20at%2015.36.15%20(1).webp 2048w" sizes="(max-width: 768px) 92vw, 50vw">
-                        <div class="lawisa-gallery-caption" data-i18n="gallery_cap_2">Réception &amp; Espace d'Accueil</div>
+                            decoding="async"
+                            srcset="public/images/WhatsApp%20Image%202026-11-15%20at%2015.36.15%20(1)-640w.webp 640w, public/images/WhatsApp%20Image%202026-11-15%20at%2015.36.15%20(1).webp 2048w"
+                            sizes="(max-width: 768px) 92vw, 50vw">
+                        <div class="lawisa-gallery-caption" data-i18n="gallery_cap_2">Réception &amp; Espace d'Accueil
+                        </div>
                     </div>
                 </div>
 
                 <div class="lawisa-gallery-item is-wide-right gallery-item" data-index="2" role="button" tabindex="0">
                     <div class="lawisa-gallery-inner">
-                        <img width="2048" height="1365" src="public/images/WhatsApp Image 2026-11-15 at 15.36.14 (1).webp"
-                            alt="Cabine de soin traditionnelle thaïlandaise" data-i18n-alt="gallery_cap_3" loading="lazy"
-                            decoding="async" srcset="public/images/WhatsApp%20Image%202026-11-15%20at%2015.36.14%20(1)-640w.webp 640w, public/images/WhatsApp%20Image%202026-11-15%20at%2015.36.14%20(1).webp 2048w" sizes="(max-width: 768px) 92vw, 50vw">
-                        <div class="lawisa-gallery-caption" data-i18n="gallery_cap_3">Cabine de Soin Traditionnelle</div>
+                        <img width="2048" height="1365"
+                            src="public/images/WhatsApp Image 2026-11-15 at 15.36.14 (1).webp"
+                            alt="Cabine de soin traditionnelle thaïlandaise" data-i18n-alt="gallery_cap_3"
+                            loading="lazy" decoding="async"
+                            srcset="public/images/WhatsApp%20Image%202026-11-15%20at%2015.36.14%20(1)-640w.webp 640w, public/images/WhatsApp%20Image%202026-11-15%20at%2015.36.14%20(1).webp 2048w"
+                            sizes="(max-width: 768px) 92vw, 50vw">
+                        <div class="lawisa-gallery-caption" data-i18n="gallery_cap_3">Cabine de Soin Traditionnelle
+                        </div>
                     </div>
                 </div>
 
                 <div class="lawisa-gallery-item is-bottom-left gallery-item" data-index="3" role="button" tabindex="0">
                     <div class="lawisa-gallery-inner">
                         <img width="1365" height="2048" src="public/images/WhatsApp Image 2026-11-15 at 15.32.27.webp"
-                            alt="Sculptures et art thaïlandais à la réception" data-i18n-alt="gallery_cap_4" loading="lazy"
-                            decoding="async" srcset="public/images/WhatsApp%20Image%202026-11-15%20at%2015.32.27-640w.webp 640w, public/images/WhatsApp%20Image%202026-11-15%20at%2015.32.27.webp 1365w" sizes="(max-width: 768px) 92vw, 50vw">
-                        <div class="lawisa-gallery-caption" data-i18n="gallery_cap_4">Sculptures &amp; Art Thaïlandais</div>
+                            alt="Sculptures et art thaïlandais à la réception" data-i18n-alt="gallery_cap_4"
+                            loading="lazy" decoding="async"
+                            srcset="public/images/WhatsApp%20Image%202026-11-15%20at%2015.32.27-640w.webp 640w, public/images/WhatsApp%20Image%202026-11-15%20at%2015.32.27.webp 1365w"
+                            sizes="(max-width: 768px) 92vw, 50vw">
+                        <div class="lawisa-gallery-caption" data-i18n="gallery_cap_4">Sculptures &amp; Art Thaïlandais
+                        </div>
                     </div>
                 </div>
 
                 <div class="lawisa-gallery-item is-bottom-mid gallery-item" data-index="4" role="button" tabindex="0">
                     <div class="lawisa-gallery-inner">
-                        <img width="2048" height="1364" src="public/images/WhatsApp Image 2026-11-15 at 15.36.15 (4).webp"
-                            alt="Suite Duo privée lumineuse" data-i18n-alt="gallery_cap_5" loading="lazy" decoding="async" srcset="public/images/WhatsApp%20Image%202026-11-15%20at%2015.36.15%20(4)-640w.webp 640w, public/images/WhatsApp%20Image%202026-11-15%20at%2015.36.15%20(4).webp 2048w" sizes="(max-width: 768px) 92vw, 50vw">
+                        <img width="2048" height="1364"
+                            src="public/images/WhatsApp Image 2026-11-15 at 15.36.15 (4).webp"
+                            alt="Suite Duo privée lumineuse" data-i18n-alt="gallery_cap_5" loading="lazy"
+                            decoding="async"
+                            srcset="public/images/WhatsApp%20Image%202026-11-15%20at%2015.36.15%20(4)-640w.webp 640w, public/images/WhatsApp%20Image%202026-11-15%20at%2015.36.15%20(4).webp 2048w"
+                            sizes="(max-width: 768px) 92vw, 50vw">
                         <div class="lawisa-gallery-caption" data-i18n="gallery_cap_5">Suite Duo Privée</div>
                     </div>
                 </div>
 
                 <div class="lawisa-gallery-item is-bottom-right gallery-item" data-index="5" role="button" tabindex="0">
                     <div class="lawisa-gallery-inner">
-                        <img width="1365" height="2048" src="public/images/WhatsApp Image 2026-11-15 at 15.36.15 (6).webp"
+                        <img width="1365" height="2048"
+                            src="public/images/WhatsApp Image 2026-11-15 at 15.36.15 (6).webp"
                             alt="Préparation de cabine et fleurs de frangipanier" data-i18n-alt="gallery_cap_6"
-                            loading="lazy" decoding="async" srcset="public/images/WhatsApp%20Image%202026-11-15%20at%2015.36.15%20(6)-640w.webp 640w, public/images/WhatsApp%20Image%202026-11-15%20at%2015.36.15%20(6).webp 1365w" sizes="(max-width: 768px) 92vw, 50vw">
-                        <div class="lawisa-gallery-caption" data-i18n="gallery_cap_6">Détails &amp; Fleurs de Frangipanier
+                            loading="lazy" decoding="async"
+                            srcset="public/images/WhatsApp%20Image%202026-11-15%20at%2015.36.15%20(6)-640w.webp 640w, public/images/WhatsApp%20Image%202026-11-15%20at%2015.36.15%20(6).webp 1365w"
+                            sizes="(max-width: 768px) 92vw, 50vw">
+                        <div class="lawisa-gallery-caption" data-i18n="gallery_cap_6">Détails &amp; Fleurs de
+                            Frangipanier
                         </div>
                     </div>
                 </div>
@@ -879,7 +920,9 @@
                     <div class="lawisa-faq-panel" id="lawisa-faq-panel-1" role="region"
                         aria-labelledby="lawisa-faq-trigger-1">
                         <div class="lawisa-faq-panel-inner">
-                            <p class="lawisa-faq-answer" data-i18n="faq_a1">Au 183&nbsp;Rue du Faubourg Saint-Honoré à Paris&nbsp;8ème, à quelques pas des Champs-Élysées et des stations de métro Saint-Philippe-du-Roule, Miromesnil et&nbsp;Courcelles.</p>
+                            <p class="lawisa-faq-answer" data-i18n="faq_a1">Au 183&nbsp;Rue du Faubourg Saint-Honoré à
+                                Paris&nbsp;8ème, à quelques pas des Champs-Élysées et des stations de métro
+                                Saint-Philippe-du-Roule, Miromesnil et&nbsp;Courcelles.</p>
                         </div>
                     </div>
                 </article>
@@ -977,7 +1020,9 @@
             <div class="lawisa-contact-header fade-in-up">
                 <span class="lawisa-contact-eyebrow" data-i18n="contact_eyebrow">NOUS TROUVER · PARIS 8E</span>
                 <h2 class="lawisa-contact-title" data-i18n="contact_title">Retrouvez-nous au cœur de&nbsp;Paris</h2>
-                <p class="lawisa-contact-access" data-i18n="contact_access_desc">Situé au 183&nbsp;Rue du Faubourg Saint-Honoré à Paris&nbsp;8ème, à deux pas des Champs-Élysées et facilement accessible en métro depuis Saint-Philippe-du-Roule, Miromesnil et&nbsp;Courcelles.</p>
+                <p class="lawisa-contact-access" data-i18n="contact_access_desc">Situé au 183&nbsp;Rue du Faubourg
+                    Saint-Honoré à Paris&nbsp;8ème, à deux pas des Champs-Élysées et facilement accessible en métro
+                    depuis Saint-Philippe-du-Roule, Miromesnil et&nbsp;Courcelles.</p>
             </div>
 
             <div class="lawisa-contact-layout">
@@ -988,7 +1033,9 @@
                             <img src="public/images/WhatsApp Image 2026-11-15 at 15.36.14.webp"
                                 alt="Façade et entrée du salon LAWISA Thaï Massage — 183 Rue du Faubourg Saint-Honoré, Paris 8e"
                                 data-i18n-alt="contact_facade_alt" width="1330" height="1995"
-                                class="lawisa-contact-facade-img" loading="lazy" decoding="async" srcset="public/images/WhatsApp%20Image%202026-11-15%20at%2015.36.14-640w.webp 640w, public/images/WhatsApp%20Image%202026-11-15%20at%2015.36.14.webp 1330w" sizes="(max-width: 768px) 92vw, 50vw">
+                                class="lawisa-contact-facade-img" loading="lazy" decoding="async"
+                                srcset="public/images/WhatsApp%20Image%202026-11-15%20at%2015.36.14-640w.webp 640w, public/images/WhatsApp%20Image%202026-11-15%20at%2015.36.14.webp 1330w"
+                                sizes="(max-width: 768px) 92vw, 50vw">
                             <div class="lawisa-contact-facade-scrim" aria-hidden="true"></div>
                             <figcaption class="lawisa-contact-facade-pill">
                                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -1004,7 +1051,8 @@
 
                 <!-- Right (45%): Interactive Google Map (Matched Height & Gold Frame) -->
                 <div class="lawisa-contact-map-slot fade-in-up" style="transition-delay: 0.12s;">
-                    <svg width="10" height="10" style="position:fixed;left:-9999px;top:-9999px;pointer-events:none;" aria-hidden="true" focusable="false">
+                    <svg width="10" height="10" style="position:fixed;left:-9999px;top:-9999px;pointer-events:none;"
+                        aria-hidden="true" focusable="false">
                         <defs>
                             <filter id="lawisa-light-map" color-interpolation-filters="sRGB">
                                 <feColorMatrix in="SourceGraphic" type="saturate" values="0.30" result="desat" />
@@ -1139,12 +1187,10 @@
         <div class="lawisa-closing-media">
             <img src="public/images/Modern%20Spa%20Reception%20with%20Golden%20Accents.webp"
                 alt="Accueil et salon d'attente doré du spa LAWISA Thaï Massage à Paris 8ᵉ"
-                data-i18n-alt="closing_img_alt"
-                class="lawisa-closing-photo"
-                width="1448"
-                height="1086"
-                loading="lazy"
-                decoding="async" srcset="public/images/Modern%20Spa%20Reception%20with%20Golden%20Accents-640w.webp 640w, public/images/Modern%20Spa%20Reception%20with%20Golden%20Accents.webp 1448w" sizes="100vw">
+                data-i18n-alt="closing_img_alt" class="lawisa-closing-photo" width="1448" height="1086" loading="lazy"
+                decoding="async"
+                srcset="public/images/Modern%20Spa%20Reception%20with%20Golden%20Accents-640w.webp 640w, public/images/Modern%20Spa%20Reception%20with%20Golden%20Accents.webp 1448w"
+                sizes="100vw">
         </div>
 
         <div class="lawisa-closing-container">
@@ -1154,9 +1200,7 @@
                     Votre moment de sérénité <span class="lawisa-closing-accent">commence ici.</span>
                 </h2>
                 <a href="https://www.fresha.com/a/lawisa-thai-massage-paris-183-rue-du-faubourg-saint-honore-oiragzk9/booking"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="lawisa-closing-btn"
+                    target="_blank" rel="noopener noreferrer" class="lawisa-closing-btn"
                     data-i18n="closing_btn">RÉSERVER</a>
             </div>
         </div>
@@ -1168,10 +1212,15 @@
             <div class="footer-grid">
                 <!-- Brand Column -->
                 <div class="footer-brand fade-in-up">
-                    <a href="#accueil" class="logo" aria-label="LAWISA Thaï Massage — Haut de page" data-i18n-aria="footer_top_aria">
-                        <img width="1962" height="801" src="public/images/logo-gold.webp" alt="Logo LAWISA Thaï Massage" class="footer-logo-img" decoding="async" srcset="public/images/logo-gold-640w.webp 640w, public/images/logo-gold.webp 1962w" sizes="(max-width: 768px) 130px, 220px">
+                    <a href="#accueil" class="logo" aria-label="LAWISA Thaï Massage — Haut de page"
+                        data-i18n-aria="footer_top_aria">
+                        <img width="1962" height="801" src="public/images/logo-gold.webp" alt="Logo LAWISA Thaï Massage"
+                            class="footer-logo-img" decoding="async"
+                            srcset="public/images/logo-gold-640w.webp 640w, public/images/logo-gold.webp 1962w"
+                            sizes="(max-width: 768px) 130px, 220px">
                     </a>
-                    <p class="footer-desc" data-i18n="footer_desc">L’art du massage thaïlandais traditionnel au cœur du 8ᵉ arrondissement de Paris.</p>
+                    <p class="footer-desc" data-i18n="footer_desc">L’art du massage thaïlandais traditionnel au cœur du
+                        8ᵉ arrondissement de Paris.</p>
                     <address class="footer-meta">
                         <span class="footer-address">183 Rue du Faubourg Saint-Honoré<br>75008 Paris</span>
                         <a href="tel:+33636432381" class="footer-phone">06 36 43 23 81</a>
@@ -1191,7 +1240,8 @@
                 </div>
 
                 <!-- Nav Column -->
-                <nav class="footer-nav fade-in-up" style="transition-delay: 0.08s;" aria-label="Navigation pied de page" data-i18n-aria="footer_nav_aria">
+                <nav class="footer-nav fade-in-up" style="transition-delay: 0.08s;" aria-label="Navigation pied de page"
+                    data-i18n-aria="footer_nav_aria">
                     <a href="#massages" data-i18n="nav_massages">Massages</a>
                     <a href="#le-salon" data-i18n="nav_salon">Le Salon</a>
                     <a href="#offres" data-i18n="footer_nav_offers">Offres</a>
@@ -1204,22 +1254,31 @@
                 <!-- Booking Column -->
                 <div class="footer-booking fade-in-up" style="transition-delay: 0.16s;">
                     <h3 data-i18n="footer_book_title">Votre moment de détente</h3>
-                    <p data-i18n="footer_book_desc">Réservez votre parenthèse bien-être en ligne, tous les jours de 11h à 20h.</p>
+                    <p data-i18n="footer_book_desc">Réservez votre parenthèse bien-être en ligne, tous les jours de 11h
+                        à 20h.</p>
                     <a href="https://www.fresha.com/a/lawisa-thai-massage-paris-183-rue-du-faubourg-saint-honore-oiragzk9/booking"
-                        target="_blank" rel="noopener noreferrer" class="footer-btn" data-i18n="footer_book_btn">RÉSERVER</a>
+                        target="_blank" rel="noopener noreferrer" class="footer-btn"
+                        data-i18n="footer_book_btn">RÉSERVER</a>
 
-                    <div class="footer-lang notranslate" translate="no" role="group" aria-label="Choisir la langue" data-i18n-aria="footer_lang_aria">
-                        <a href="/" class="lang-btn active" data-lang="fr" hreflang="fr" aria-current="true" translate="no">FR</a><span class="lang-divider" aria-hidden="true">|</span><a href="/?lang=en" class="lang-btn" data-lang="en" hreflang="en" aria-current="false" translate="no">EN</a>
+                    <div class="footer-lang notranslate" translate="no" role="group" aria-label="Choisir la langue"
+                        data-i18n-aria="footer_lang_aria">
+                        <a href="/" class="lang-btn active" data-lang="fr" hreflang="fr" aria-current="true"
+                            translate="no">FR</a><span class="lang-divider" aria-hidden="true">|</span><a
+                            href="/?lang=en" class="lang-btn" data-lang="en" hreflang="en" aria-current="false"
+                            translate="no">EN</a>
                     </div>
                 </div>
             </div>
 
             <div class="footer-bottom">
-                <p class="footer-copyright" data-i18n="footer_rights">&copy; 2026 Lawisa Thaï Massage. Tous droits réservés.</p>
+                <p class="footer-copyright" data-i18n="footer_rights">&copy; 2026 Lawisa Thaï Massage. Tous droits
+                    réservés.</p>
                 <div class="footer-legal">
-                    <a href="/mentions-legales/" data-i18n="footer_legal" data-i18n-href="footer_legal_url">Mentions légales</a>
+                    <a href="/mentions-legales/" data-i18n="footer_legal" data-i18n-href="footer_legal_url">Mentions
+                        légales</a>
                     <span class="footer-legal-sep" aria-hidden="true">·</span>
-                    <a href="/politique-de-confidentialite/" data-i18n="footer_privacy" data-i18n-href="footer_privacy_url">Politique de confidentialité</a>
+                    <a href="/politique-de-confidentialite/" data-i18n="footer_privacy"
+                        data-i18n-href="footer_privacy_url">Politique de confidentialité</a>
                 </div>
             </div>
         </div>
@@ -1675,15 +1734,15 @@
             const urlParams = new URLSearchParams(window.location.search);
             const paramLang = urlParams.get('lang');
             if (paramLang === 'en') {
-                try { window.sessionStorage.setItem('lawisa_lang', 'en'); } catch (e) {}
+                try { window.sessionStorage.setItem('lawisa_lang', 'en'); } catch (e) { }
                 return 'en';
             }
             if (paramLang === 'fr') {
-                try { window.sessionStorage.setItem('lawisa_lang', 'fr'); } catch (e) {}
+                try { window.sessionStorage.setItem('lawisa_lang', 'fr'); } catch (e) { }
                 return 'fr';
             }
             let storedLang = null;
-            try { storedLang = window.sessionStorage.getItem('lawisa_lang'); } catch (e) {}
+            try { storedLang = window.sessionStorage.getItem('lawisa_lang'); } catch (e) { }
             if (storedLang === 'en') {
                 syncLangUrl('en');
                 return 'en';
@@ -1695,7 +1754,7 @@
             btn.addEventListener('click', (e) => {
                 e.preventDefault();
                 const selectedLang = btn.getAttribute('data-lang') === 'en' ? 'en' : 'fr';
-                try { window.sessionStorage.setItem('lawisa_lang', selectedLang); } catch (err) {}
+                try { window.sessionStorage.setItem('lawisa_lang', selectedLang); } catch (err) { }
                 syncLangUrl(selectedLang);
                 applyLanguage(selectedLang);
             });
@@ -2056,10 +2115,32 @@
             });
         }
 
-        // Special Offers Visual Cards — Mobile Tap & Keyboard Reveal
+        // Special Offers Visual Cards — Mobile Scroll-Centered Smooth Golden Reveal & Desktop/Keyboard Reveal
         try {
-            const offerCards = document.querySelectorAll('.lawisa-offer-card');
-            if (offerCards.length) {
+            const offersGrid = document.querySelector('.lawisa-offers-grid');
+            const offerCards = Array.from(document.querySelectorAll('.lawisa-offer-card'));
+            if (offersGrid && offerCards.length) {
+                const isMobileOffers = () => window.matchMedia
+                    ? window.matchMedia('(max-width: 640px)').matches
+                    : window.innerWidth <= 640;
+
+                const SWIPE_MOVE_THRESHOLD = 10;
+                const SWIPE_SCROLL_THRESHOLD = 6;
+                const CLICK_SUPPRESS_MS = 400;
+
+                let activeOfferCard = null;
+                let manualTapCard = null;
+                let manualTapScrollY = 0;
+                let wasMobileMode = isMobileOffers();
+
+                let gestureActive = false;
+                let gestureSource = null;
+                let gestureStartX = 0;
+                let gestureStartY = 0;
+                let gestureStartScrollY = 0;
+                let gestureMoved = false;
+                let suppressClickUntil = 0;
+
                 const closeAllOfferCards = (exceptCard) => {
                     offerCards.forEach(c => {
                         if (c !== exceptCard) {
@@ -2067,15 +2148,199 @@
                             c.setAttribute('aria-expanded', 'false');
                         }
                     });
+                    if (!exceptCard) activeOfferCard = null;
                 };
+
+                const setOpenOfferCard = (targetCard) => {
+                    if (targetCard === activeOfferCard) return;
+                    closeAllOfferCards(targetCard);
+                    if (targetCard) {
+                        targetCard.classList.add('is-open');
+                        targetCard.setAttribute('aria-expanded', 'true');
+                    }
+                    activeOfferCard = targetCard;
+                };
+
+                const syncCenteredOfferCard = () => {
+                    const mobile = isMobileOffers();
+                    if (!mobile) {
+                        if (wasMobileMode) {
+                            wasMobileMode = false;
+                            manualTapCard = null;
+                            setOpenOfferCard(null);
+                        }
+                        return;
+                    }
+                    wasMobileMode = true;
+
+                    if (manualTapCard) {
+                        if (Math.abs(window.scrollY - manualTapScrollY) <= 40) {
+                            return;
+                        }
+                        manualTapCard = null;
+                    }
+
+                    const headerEl = document.getElementById('header');
+                    const headerH = headerEl ? headerEl.offsetHeight : 64;
+                    const viewH = window.innerHeight || document.documentElement.clientHeight;
+                    const focalY = headerH + (viewH - headerH) * 0.5;
+
+                    let closestCard = null;
+                    let closestDist = Infinity;
+
+                    for (let i = 0; i < offerCards.length; i++) {
+                        const card = offerCards[i];
+                        const r = card.getBoundingClientRect();
+                        if (r.height <= 0) continue;
+                        if (r.bottom <= headerH + 40 || r.top >= viewH - 40) continue;
+
+                        const cardCenterY = r.top + (r.height / 2);
+                        const dist = Math.abs(cardCenterY - focalY);
+                        const maxDist = Math.max(r.height * 0.72, (viewH - headerH) * 0.42);
+                        if (dist <= maxDist && dist < closestDist) {
+                            closestDist = dist;
+                            closestCard = card;
+                        }
+                    }
+
+                    setOpenOfferCard(closestCard);
+                };
+
+                const scheduleOfferSync = () => {
+                    syncCenteredOfferCard();
+                };
+
+                const beginOfferGesture = (source, x, y) => {
+                    gestureActive = true;
+                    gestureSource = source;
+                    gestureStartX = x;
+                    gestureStartY = y;
+                    gestureStartScrollY = window.scrollY;
+                    gestureMoved = false;
+                    suppressClickUntil = 0;
+                };
+
+                const trackOfferGesture = (x, y) => {
+                    if (!gestureActive || gestureMoved) return;
+                    if (
+                        Math.abs(x - gestureStartX) > SWIPE_MOVE_THRESHOLD ||
+                        Math.abs(y - gestureStartY) > SWIPE_MOVE_THRESHOLD ||
+                        Math.abs(window.scrollY - gestureStartScrollY) > SWIPE_SCROLL_THRESHOLD
+                    ) {
+                        gestureMoved = true;
+                    }
+                };
+
+                const endOfferGesture = (x, y, forceMoved) => {
+                    if (!gestureActive) return;
+                    if (typeof x === 'number' && typeof y === 'number') {
+                        trackOfferGesture(x, y);
+                    }
+                    if (forceMoved || gestureMoved) {
+                        suppressClickUntil = performance.now() + CLICK_SUPPRESS_MS;
+                    }
+                    gestureActive = false;
+                    gestureSource = null;
+                };
+
+                offersGrid.addEventListener('touchstart', (e) => {
+                    if (!isMobileOffers()) return;
+                    if (e.touches.length !== 1) {
+                        gestureActive = true;
+                        gestureSource = 'touch';
+                        gestureMoved = true;
+                        return;
+                    }
+                    const t = e.touches[0];
+                    beginOfferGesture('touch', t.clientX, t.clientY);
+                }, { passive: true });
+
+                offersGrid.addEventListener('touchmove', (e) => {
+                    if (!gestureActive || gestureSource !== 'touch') return;
+                    if (e.touches.length !== 1) {
+                        gestureMoved = true;
+                        return;
+                    }
+                    const t = e.touches[0];
+                    trackOfferGesture(t.clientX, t.clientY);
+                }, { passive: true });
+
+                offersGrid.addEventListener('touchend', (e) => {
+                    if (gestureSource !== 'touch') return;
+                    const t = e.changedTouches && e.changedTouches[0];
+                    endOfferGesture(t ? t.clientX : undefined, t ? t.clientY : undefined, false);
+                }, { passive: true });
+
+                offersGrid.addEventListener('touchcancel', () => {
+                    if (gestureSource !== 'touch') return;
+                    endOfferGesture(undefined, undefined, true);
+                }, { passive: true });
+
+                if ('PointerEvent' in window) {
+                    offersGrid.addEventListener('pointerdown', (e) => {
+                        if (!isMobileOffers() || e.pointerType === 'touch') return;
+                        beginOfferGesture('pointer', e.clientX, e.clientY);
+                    }, { passive: true });
+
+                    window.addEventListener('pointermove', (e) => {
+                        if (!gestureActive || gestureSource !== 'pointer') return;
+                        trackOfferGesture(e.clientX, e.clientY);
+                    }, { passive: true });
+
+                    window.addEventListener('pointerup', (e) => {
+                        if (gestureSource !== 'pointer') return;
+                        endOfferGesture(e.clientX, e.clientY, false);
+                    }, { passive: true });
+
+                    window.addEventListener('pointercancel', () => {
+                        if (gestureSource !== 'pointer') return;
+                        endOfferGesture(undefined, undefined, true);
+                    }, { passive: true });
+                }
+
+                window.addEventListener('scroll', () => {
+                    if (gestureActive && Math.abs(window.scrollY - gestureStartScrollY) > SWIPE_SCROLL_THRESHOLD) {
+                        gestureMoved = true;
+                    }
+                    scheduleOfferSync();
+                }, { passive: true });
+                window.addEventListener('resize', scheduleOfferSync, { passive: true });
+                window.addEventListener('orientationchange', scheduleOfferSync, { passive: true });
+                window.addEventListener('lawisa:langchange', scheduleOfferSync);
 
                 offerCards.forEach(card => {
                     card.addEventListener('click', (e) => {
-                        if (e.target.closest('.lawisa-offer-cta')) return;
+                        const isCta = Boolean(e.target.closest('.lawisa-offer-cta'));
+
+                        if (isMobileOffers()) {
+                            const wasSwipe = gestureMoved || performance.now() < suppressClickUntil;
+                            gestureMoved = false;
+                            suppressClickUntil = 0;
+
+                            if (wasSwipe) {
+                                e.preventDefault();
+                                e.stopPropagation();
+                                return;
+                            }
+
+                            if (isCta) return;
+
+                            if (!card.classList.contains('is-open')) {
+                                e.preventDefault();
+                                manualTapCard = card;
+                                manualTapScrollY = window.scrollY;
+                                setOpenOfferCard(card);
+                            }
+                            // Active offer card & image do not navigate — only the CTA button navigates
+                            return;
+                        }
+
+                        if (isCta) return;
                         const willOpen = !card.classList.contains('is-open');
                         closeAllOfferCards(card);
                         card.classList.toggle('is-open', willOpen);
                         card.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+                        activeOfferCard = willOpen ? card : null;
                         if (!willOpen && document.activeElement === card) {
                             card.blur();
                         }
@@ -2089,19 +2354,28 @@
                             closeAllOfferCards(card);
                             card.classList.toggle('is-open', willOpen);
                             card.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+                            activeOfferCard = willOpen ? card : null;
                         } else if (e.key === 'Escape') {
                             card.classList.remove('is-open');
                             card.setAttribute('aria-expanded', 'false');
+                            if (activeOfferCard === card) activeOfferCard = null;
                             card.blur();
                         }
                     });
                 });
 
                 document.addEventListener('click', (e) => {
+                    if (isMobileOffers()) return;
                     if (!e.target.closest('.lawisa-offer-card')) {
                         closeAllOfferCards(null);
                     }
                 });
+
+                syncCenteredOfferCard();
+                if (document.readyState === 'loading') {
+                    document.addEventListener('DOMContentLoaded', syncCenteredOfferCard, { once: true });
+                }
+                window.addEventListener('load', syncCenteredOfferCard, { once: true, passive: true });
             }
         } catch (err) {
             console.error('LAWISA offer cards interaction error:', err);
@@ -2154,7 +2428,7 @@
             console.error('LAWISA FAQ accordion error:', err);
         }
 
-        // Mobile & Tablet Massage Carousel: Instant Active Centered Card Golden Glow + Tap-to-Center
+        // Mobile & Tablet Massage Carousel: Instant Centered Golden Cover + Description Popup + Click-to-Massage Navigation
         (function initMobileMassageActiveCard() {
             const wrapper = document.querySelector('.services-wrapper');
             const cards = Array.from(document.querySelectorAll('.services-grid .service-card'));
@@ -2164,18 +2438,75 @@
                 ? window.matchMedia('(max-width: 1024px)').matches
                 : window.innerWidth <= 1024;
 
+            const SWIPE_MOVE_THRESHOLD = 10;
+            const SWIPE_SCROLL_THRESHOLD = 6;
+            const CLICK_SUPPRESS_MS = 400;
+
             let cardCenters = [];
             let activeCard = null;
             let watchRafId = 0;
             let lastWatchedLeft = -1;
             let stableFrames = 0;
             let isTouching = false;
+            let programmaticTargetLeft = null;
+            let programmaticUntil = 0;
+
+            let gestureActive = false;
+            let gestureSource = null; // 'touch' | 'pointer'
+            let gestureStartX = 0;
+            let gestureStartY = 0;
+            let gestureStartScrollLeft = 0;
+            let gestureStartScrollY = 0;
+            let gestureMoved = false;
+            let suppressClickUntil = 0;
+
+            function syncAriaStates() {
+                const mobile = isMobileCarousel();
+                cards.forEach((card) => {
+                    if (mobile) {
+                        card.setAttribute('aria-expanded', card === activeCard ? 'true' : 'false');
+                    } else {
+                        card.removeAttribute('aria-expanded');
+                    }
+                });
+            }
 
             function setActiveCard(targetCard) {
                 if (targetCard === activeCard) return;
-                if (activeCard) activeCard.classList.remove('is-active-mobile');
-                if (targetCard) targetCard.classList.add('is-active-mobile');
+                if (activeCard) {
+                    activeCard.classList.remove('is-active-mobile');
+                    if (isMobileCarousel()) activeCard.setAttribute('aria-expanded', 'false');
+                }
+                if (targetCard) {
+                    targetCard.classList.add('is-active-mobile');
+                    if (isMobileCarousel()) targetCard.setAttribute('aria-expanded', 'true');
+                }
                 activeCard = targetCard;
+            }
+
+            function measureDescHeights() {
+                const mobile = isMobileCarousel();
+                cards.forEach((card) => {
+                    const desc = card.querySelector('.service-desc');
+                    if (!desc) return;
+                    if (!mobile) {
+                        desc.style.removeProperty('--desc-h');
+                        return;
+                    }
+                    const h = Math.ceil(desc.scrollHeight);
+                    if (h > 0) {
+                        desc.style.setProperty('--desc-h', (h + 4) + 'px');
+                    }
+                });
+            }
+
+            function isCarouselInView() {
+                const r = wrapper.getBoundingClientRect();
+                if (r.height <= 0) return false;
+                const headerEl = document.getElementById('header');
+                const headerH = headerEl ? headerEl.offsetHeight : 64;
+                const viewH = window.innerHeight || document.documentElement.clientHeight;
+                return r.bottom > headerH + 60 && r.top < viewH - 60;
             }
 
             function measureCardCenters() {
@@ -2195,7 +2526,19 @@
             function syncCenteredCard() {
                 if (!isMobileCarousel()) {
                     setActiveCard(null);
+                    syncAriaStates();
                     return;
+                }
+                if (!isCarouselInView()) {
+                    setActiveCard(null);
+                    return;
+                }
+                if (programmaticTargetLeft !== null) {
+                    if (Math.abs(wrapper.scrollLeft - programmaticTargetLeft) <= 12 || performance.now() >= programmaticUntil) {
+                        programmaticTargetLeft = null;
+                    } else {
+                        return;
+                    }
                 }
                 const viewW = wrapper.clientWidth;
                 if (viewW <= 0) return;
@@ -2214,7 +2557,12 @@
                         closestCard = cards[i];
                     }
                 }
-                setActiveCard(closestCard);
+                const cardW = cards[0].offsetWidth || 300;
+                if (closestDist <= cardW * 0.34) {
+                    setActiveCard(closestCard);
+                } else {
+                    setActiveCard(null);
+                }
             }
 
             function watchMomentum() {
@@ -2243,54 +2591,176 @@
             }
 
             function remeasureAndSync() {
+                programmaticTargetLeft = null;
+                measureDescHeights();
                 measureCardCenters();
                 syncCenteredCard();
+                syncAriaStates();
             }
 
-            wrapper.addEventListener('touchstart', () => {
+            function beginGesture(source, x, y) {
+                programmaticTargetLeft = null;
+                gestureActive = true;
+                gestureSource = source;
+                gestureStartX = x;
+                gestureStartY = y;
+                gestureStartScrollLeft = wrapper.scrollLeft;
+                gestureStartScrollY = window.scrollY;
+                gestureMoved = false;
+                suppressClickUntil = 0;
+            }
+
+            function trackGesture(x, y) {
+                if (!gestureActive || gestureMoved) return;
+                if (
+                    Math.abs(x - gestureStartX) > SWIPE_MOVE_THRESHOLD ||
+                    Math.abs(y - gestureStartY) > SWIPE_MOVE_THRESHOLD ||
+                    Math.abs(wrapper.scrollLeft - gestureStartScrollLeft) > SWIPE_SCROLL_THRESHOLD ||
+                    Math.abs(window.scrollY - gestureStartScrollY) > SWIPE_SCROLL_THRESHOLD
+                ) {
+                    gestureMoved = true;
+                }
+            }
+
+            function endGesture(x, y, forceMoved) {
+                if (!gestureActive) return;
+                if (typeof x === 'number' && typeof y === 'number') {
+                    trackGesture(x, y);
+                }
+                if (forceMoved || gestureMoved) {
+                    suppressClickUntil = performance.now() + CLICK_SUPPRESS_MS;
+                }
+                gestureActive = false;
+                gestureSource = null;
+            }
+
+            wrapper.addEventListener('touchstart', (e) => {
+                if (!isMobileCarousel()) return;
                 isTouching = true;
                 if (cardCenters.length !== cards.length) measureCardCenters();
+                if (e.touches.length !== 1) {
+                    gestureActive = true;
+                    gestureSource = 'touch';
+                    gestureMoved = true;
+                } else {
+                    const t = e.touches[0];
+                    beginGesture('touch', t.clientX, t.clientY);
+                }
                 startWatch();
             }, { passive: true });
-            wrapper.addEventListener('touchmove', syncCenteredCard, { passive: true });
-            wrapper.addEventListener('touchend', () => {
+
+            wrapper.addEventListener('touchmove', (e) => {
+                if (gestureActive && gestureSource === 'touch') {
+                    if (e.touches.length !== 1) {
+                        gestureMoved = true;
+                    } else {
+                        const t = e.touches[0];
+                        trackGesture(t.clientX, t.clientY);
+                    }
+                }
+                syncCenteredCard();
+            }, { passive: true });
+
+            wrapper.addEventListener('touchend', (e) => {
                 isTouching = false;
+                if (gestureSource === 'touch') {
+                    const t = e.changedTouches && e.changedTouches[0];
+                    endGesture(t ? t.clientX : undefined, t ? t.clientY : undefined, false);
+                }
                 startWatch();
             }, { passive: true });
+
             wrapper.addEventListener('touchcancel', () => {
                 isTouching = false;
+                if (gestureSource === 'touch') {
+                    endGesture(undefined, undefined, true);
+                }
                 startWatch();
             }, { passive: true });
-            wrapper.addEventListener('scroll', startWatch, { passive: true });
-            if ('onscrollend' in window) {
-                wrapper.addEventListener('scrollend', syncCenteredCard, { passive: true });
+
+            if ('PointerEvent' in window) {
+                wrapper.addEventListener('pointerdown', (e) => {
+                    if (!isMobileCarousel() || e.pointerType === 'touch') return;
+                    beginGesture('pointer', e.clientX, e.clientY);
+                }, { passive: true });
+
+                window.addEventListener('pointermove', (e) => {
+                    if (!gestureActive || gestureSource !== 'pointer') return;
+                    trackGesture(e.clientX, e.clientY);
+                }, { passive: true });
+
+                window.addEventListener('pointerup', (e) => {
+                    if (gestureSource !== 'pointer') return;
+                    endGesture(e.clientX, e.clientY, false);
+                }, { passive: true });
+
+                window.addEventListener('pointercancel', () => {
+                    if (gestureSource !== 'pointer') return;
+                    endGesture(undefined, undefined, true);
+                }, { passive: true });
             }
+
+            wrapper.addEventListener('scroll', () => {
+                if (gestureActive && Math.abs(wrapper.scrollLeft - gestureStartScrollLeft) > SWIPE_SCROLL_THRESHOLD) {
+                    gestureMoved = true;
+                }
+                startWatch();
+            }, { passive: true });
+
+            if ('onscrollend' in window) {
+                wrapper.addEventListener('scrollend', () => {
+                    programmaticTargetLeft = null;
+                    syncCenteredCard();
+                }, { passive: true });
+            }
+
+            window.addEventListener('scroll', syncCenteredCard, { passive: true });
             window.addEventListener('resize', remeasureAndSync, { passive: true });
             window.addEventListener('orientationchange', remeasureAndSync, { passive: true });
             window.addEventListener('lawisa:langchange', remeasureAndSync);
+            if (document.fonts && document.fonts.ready) {
+                document.fonts.ready.then(remeasureAndSync);
+            }
 
-            // Tapping a non-centered card centers & activates it; tapping the centered card opens its detail page
+            // Clicking the active centered card opens that exact massage page; tapping a peeking side card centers & activates it
             cards.forEach((card, idx) => {
                 card.addEventListener('click', (e) => {
-                    if (e.target.closest('.service-link')) return;
+                    const isBookLink = Boolean(e.target.closest('.service-link'));
 
-                    if (isMobileCarousel() && card !== activeCard) {
-                        e.preventDefault();
-                        e.stopPropagation();
-                        setActiveCard(card);
-                        if (cardCenters.length !== cards.length) measureCardCenters();
-                        const maxScroll = Math.max(0, wrapper.scrollWidth - wrapper.clientWidth);
-                        const targetLeft = cardCenters.length === cards.length
-                            ? cardCenters[idx] - (wrapper.clientWidth / 2)
-                            : wrapper.scrollLeft + ((card.getBoundingClientRect().left + card.offsetWidth / 2) - (wrapper.getBoundingClientRect().left + wrapper.clientWidth / 2));
-                        const clampedLeft = Math.max(0, Math.min(maxScroll, targetLeft));
-                        const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-                        wrapper.scrollTo({ left: clampedLeft, behavior: reduced ? 'auto' : 'smooth' });
-                        startWatch();
-                        return;
+                    if (isMobileCarousel()) {
+                        const wasSwipe = gestureMoved || performance.now() < suppressClickUntil;
+                        gestureMoved = false;
+                        suppressClickUntil = 0;
+
+                        if (wasSwipe) {
+                            e.preventDefault();
+                            e.stopPropagation();
+                            return;
+                        }
+
+                        // Booking button remains independently clickable
+                        if (isBookLink) return;
+
+                        if (card !== activeCard) {
+                            e.preventDefault();
+                            e.stopPropagation();
+                            setActiveCard(card);
+                            if (cardCenters.length !== cards.length) measureCardCenters();
+                            const maxScroll = Math.max(0, wrapper.scrollWidth - wrapper.clientWidth);
+                            const targetLeft = cardCenters.length === cards.length
+                                ? cardCenters[idx] - (wrapper.clientWidth / 2)
+                                : wrapper.scrollLeft + ((card.getBoundingClientRect().left + card.offsetWidth / 2) - (wrapper.getBoundingClientRect().left + wrapper.clientWidth / 2));
+                            const clampedLeft = Math.max(0, Math.min(maxScroll, targetLeft));
+                            const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                            programmaticTargetLeft = clampedLeft;
+                            programmaticUntil = performance.now() + 450;
+                            wrapper.scrollTo({ left: clampedLeft, behavior: reduced ? 'auto' : 'smooth' });
+                            startWatch();
+                            return;
+                        }
                     }
 
-                    if (e.target.closest('a')) return;
+                    if (isBookLink || e.target.closest('a')) return;
                     const url = card.getAttribute('data-detail-url');
                     if (url) {
                         window.location.href = url;

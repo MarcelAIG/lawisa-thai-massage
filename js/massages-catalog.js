@@ -131,6 +131,7 @@
 
         ratesEl.innerHTML = '';
         const options = Array.isArray(item.options) ? item.options : [];
+        ratesEl.hidden = options.length === 0;
         options.forEach((opt, idx) => {
             const btn = document.createElement('button');
             btn.type = 'button';

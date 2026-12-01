@@ -246,6 +246,39 @@
     margin: 0;
 }
 
+.svc-benefits-list {
+    list-style: none;
+    padding: 0;
+    margin: 1.25rem 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+}
+
+.svc-benefits-list li {
+    position: relative;
+    padding-left: 1.25rem;
+    font-family: var(--font-body);
+    font-size: 0.93rem;
+    line-height: 1.55;
+    color: rgba(34, 33, 31, 0.84);
+}
+
+.svc-benefits-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.58em;
+    width: 6px;
+    height: 6px;
+    border-radius: 999px;
+    background-color: var(--lawisa-gold);
+}
+
+.svc-rates-shell .svc-section-heading + .svc-btn-book {
+    margin-top: 0.65rem;
+}
+
 /* ==========================================================================
    3. Prices & Booking
    ========================================================================== */

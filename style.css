@@ -836,6 +836,17 @@ a.hero-social:hover {
     text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
 }
 
+.service-info h3:has(+ .service-desc) {
+    margin-bottom: 0;
+    transition: margin-bottom 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.service-card:hover .service-info h3:has(+ .service-desc),
+.service-card.is-hovered .service-info h3:has(+ .service-desc),
+.service-card:focus-within .service-info h3:has(+ .service-desc) {
+    margin-bottom: 0.65rem;
+}
+
 .service-price {
     display: inline-block;
     font-family: var(--font-body);
@@ -1942,10 +1953,10 @@ a.hero-social:hover {
     width: 42px;
     height: 42px;
     border-radius: 10px;
-    background-color: #FFFFFF;
-    border: 1px solid rgba(213, 178, 99, 0.65);
-    color: var(--deep-gold);
-    box-shadow: 0 4px 12px rgba(142, 109, 37, 0.08);
+    background-color: var(--lawisa-gold);
+    border: 1px solid var(--lawisa-gold);
+    color: #1F1E1B;
+    box-shadow: 0 4px 12px rgba(142, 109, 37, 0.14);
     transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
 }
 
@@ -1956,10 +1967,10 @@ a.hero-social:hover {
 }
 
 .footer-social-link:hover {
-    background-color: var(--lawisa-gold);
+    background-color: var(--pure-white);
     border-color: var(--lawisa-gold);
     color: #1F1E1B;
-    box-shadow: 0 0 14px rgba(213, 178, 99, 0.48), 0 6px 18px rgba(213, 178, 99, 0.26);
+    box-shadow: 0 0 14px rgba(213, 178, 99, 0.44), 0 6px 20px rgba(213, 178, 99, 0.24);
     transform: translateY(-2px);
 }
 
@@ -4961,7 +4972,10 @@ a.lawisa-contact-meta-value:hover {
 
     .service-card:hover:not(.is-active-mobile) .service-price,
     .service-card.is-hovered:not(.is-active-mobile) .service-price,
-    .service-card:focus-within:not(.is-active-mobile) .service-price {
+    .service-card:focus-within:not(.is-active-mobile) .service-price,
+    .service-card:hover:not(.is-active-mobile) .service-info h3:has(+ .service-desc),
+    .service-card.is-hovered:not(.is-active-mobile) .service-info h3:has(+ .service-desc),
+    .service-card:focus-within:not(.is-active-mobile) .service-info h3:has(+ .service-desc) {
         margin-bottom: 0;
     }
 
@@ -5002,6 +5016,16 @@ a.lawisa-contact-meta-value:hover {
         font-size: 1.32rem;
         line-height: 1.18;
         margin-bottom: 0.25rem;
+    }
+
+    .service-info h3:has(+ .service-desc) {
+        margin-bottom: 0;
+        transition: margin-bottom 0.6s ease;
+    }
+
+    .service-card.is-active-mobile .service-info h3:has(+ .service-desc) {
+        margin-bottom: 0.55rem;
+        transition: margin-bottom 0.76s cubic-bezier(0.25, 0.8, 0.25, 1);
     }
 
     .service-price {
@@ -5782,7 +5806,8 @@ a.lawisa-contact-meta-value:hover {
         font-size: 1.18rem;
     }
 
-    .service-card.is-active-mobile .service-price {
+    .service-card.is-active-mobile .service-price,
+    .service-card.is-active-mobile .service-info h3:has(+ .service-desc) {
         margin-bottom: 0.45rem;
     }
 

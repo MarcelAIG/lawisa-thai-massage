@@ -3,10 +3,10 @@
  *
  * Serves `/` untouched, and rewrites `/?lang=en` at the edge via HTMLRewriter so
  * search engine crawlers receive an independently indexable English HTML document
- * with a self-referencing canonical (`https://lawisa-thai-massage.pages.dev/?lang=en`),
+ * with a self-referencing canonical (`https://lawisathaimassage.fr/?lang=en`),
  * reciprocal `hreflang` annotations, and English metadata directly in the HTTP response.
  */
-const EN_CANONICAL = "https://lawisa-thai-massage.pages.dev/?lang=en";
+const EN_CANONICAL = "https://lawisathaimassage.fr/?lang=en";
 const EN_TITLE = "Authentic Thai Massage Paris 8th – Faubourg Saint-Honoré | LAWISA";
 const EN_DESC =
     "Authentic Thai massage salon at 183 Rue du Faubourg Saint-Honoré in Paris 8th, near the Champs-Élysées and Saint-Philippe-du-Roule. Solo & Duo rituals from €45.";
